@@ -70,7 +70,7 @@ http://localhost/info2180-finalproject/
 | Field | Value |
 | --- | --- |
 | Email | admin@project2.com |
-| Password | password |
+| Password | password123 |
 
 ## Project Structure
 
