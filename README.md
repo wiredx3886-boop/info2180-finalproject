@@ -9,9 +9,9 @@ The application allows users to manage customer contacts, assign contacts to tea
 
 ## Group Members
 
-- Josiah Smith
+- Josiah Smith - 620172997
 - Jordan Morais Duke
-- Lidon Carter
+- Lidon Carter - 620173174
 
 ## Features
 

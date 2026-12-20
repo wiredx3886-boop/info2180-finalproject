@@ -1,3 +1,5 @@
+-- JDuke's Part
+
 -- Create and select the dolphin_crm database
 CREATE DATABASE IF NOT EXISTS dolphin_crm;
 USE dolphin_crm;
@@ -42,7 +44,7 @@ CREATE TABLE IF NOT EXISTS notes (
     FOREIGN KEY (created_by) REFERENCES users(id)
 );
 
--- Default Admin user:
+-- Credentials for the Default Admin user below zeen:
 -- Email: admin@project2.com
 -- Password: password123
 -- (Hash generated using PHP's password_hash('password123', PASSWORD_DEFAULT))

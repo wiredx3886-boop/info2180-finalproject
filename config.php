@@ -1,3 +1,4 @@
+<!-- LCarter -->
 <?php
 // Start PHP session on every API request that includes this file
 session_start();
