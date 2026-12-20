@@ -1,3 +1,4 @@
+// JDuke Part
 document.addEventListener('DOMContentLoaded', () => {
     // Cache core DOM elements
     const loginView  = document.getElementById('login-view');
